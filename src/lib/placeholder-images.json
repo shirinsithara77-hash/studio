@@ -1,3 +1,118 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-1",
+      "description": "User 1 Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1610014197264-b8c410ac3fe2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcm9maWxlJTIwcGVyc29ufGVufDB8fHx8MTc1ODgxOTAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile person"
+    },
+    {
+      "id": "user-2",
+      "description": "User 2 Avatar",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1559855603-ce4c8f480d76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4NzU5NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-3",
+      "description": "User 3 Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1647480674766-7fff4ae8becc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc1ODgyMzAzNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "user-4",
+      "description": "User 4 Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1463062511209-f7aa591fa72f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBuYXR1cmV8ZW58MHx8fHwxNzU4ODA1ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person nature"
+    },
+    {
+      "id": "user-5",
+      "description": "User 5 Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1535295972055-1c762f4483e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGxhdWdoaW5nfGVufDB8fHx8MTc1ODc4NjgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman laughing"
+    },
+    {
+      "id": "user-6",
+      "description": "User 6 Avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1699266699785-d527c33c037e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBjaXR5fGVufDB8fHx8MTc1ODg1ODA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man city"
+    },
+    {
+      "id": "story-1",
+      "description": "Story 1 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29uY2VydCUyMGNyb3dkfGVufDB8fHx8MTc1ODgyMTYxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "story-2",
+      "description": "Story 2 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1626951876321-3b7137628f83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmVhY2glMjBzdW5zZXR8ZW58MHx8fHwxNzU4ODA5MTUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "story-3",
+      "description": "Story 3 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1502228362178-086346ac6862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NTg4MDc2Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "story-4",
+      "description": "Story 4 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1539735776517-befcae86494d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb29kJTIwcGxhdGV8ZW58MHx8fHwxNzU4ODUyNzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food plate"
+    },
+    {
+      "id": "story-5",
+      "description": "Story 5 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1502439502085-ebf78244370a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3VudGFpbiUyMGhpa2V8ZW58MHx8fHwxNzU4ODUxMTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hike"
+    },
+    {
+      "id": "snap-1",
+      "description": "Snap 1 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1473225071450-1f1462d5aa92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzU4ODAyMTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    },
+    {
+      "id": "snap-2",
+      "description": "Snap 2 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1563311977-d285756282dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NTg4MDkxNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "latte art"
+    },
+    {
+      "id": "snap-3",
+      "description": "Snap 3 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1602684379319-1de467ca74e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkb2clMjBwYXJrfGVufDB8fHx8MTc1ODg2MzA0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dog park"
+    },
+    {
+      "id": "snap-4",
+      "description": "Snap 4 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1496449903678-68ddcb189a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmVvbiUyMHNpZ258ZW58MHx8fHwxNzU4Nzk2NzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon sign"
+    },
+    {
+      "id": "snap-5",
+      "description": "Snap 5 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1694903706094-f882417a0463?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG93ZXIlMjBtYXJrZXR8ZW58MHx8fHwxNzU4ODgwOTg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower market"
+    },
+    {
+      "id": "snap-6",
+      "description": "Snap 6 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1632693806026-1049bbd0d341?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyb29mdG9wJTIwdmlld3xlbnwwfHx8fDE3NTg4MTY1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rooftop view"
+    },
+    {
+      "id": "snap-7",
+      "description": "Snap 7 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzU4ODEyNzM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library books"
+    },
+    {
+      "id": "snap-8",
+      "description": "Snap 8 Image",
+      "imageUrl": "https://images.unsplash.com/photo-1582730147924-d92f4da00252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aW55bCUyMHJlY29yZHN8ZW58MHx8fHwxNzU4ODMzNTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vinyl records"
+    }
+  ]
 }
